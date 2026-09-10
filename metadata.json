@@ -1,0 +1,6 @@
+{
+  "name": "EletroGestão - Gestor de Manutenção e Engenharia Elétrica Industrial",
+  "description": "Sistema completo para gestão de motores industriais, diagramas unifilares, dimensionamento NBR 5410/17094, histórico de manutenção, inspeção preditiva, segurança LOTO/NR-10 com emissão de PTE e diagnóstico com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
