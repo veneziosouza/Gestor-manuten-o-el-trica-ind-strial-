@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { ElectricalNavTab } from "../../types";
+import { PWAInstallButton } from "../pwa/PWAInstallButton";
 
 interface ElectricalHeaderProps {
   activeTab: ElectricalNavTab;
@@ -68,6 +69,8 @@ export const ElectricalHeader: React.FC<ElectricalHeaderProps> = ({
 
           {/* Quick Actions */}
           <div className="flex items-center gap-2">
+            <PWAInstallButton />
+            
             <button
               onClick={() => {
                 if (confirm("Deseja restaurar os dados iniciais do parque industrial?")) {

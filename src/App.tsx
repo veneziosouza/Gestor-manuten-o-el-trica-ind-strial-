@@ -22,6 +22,7 @@ import { MaintenanceHistoryView } from "./components/maintenance/MaintenanceHist
 import { PredictiveInspectionView } from "./components/predictive/PredictiveInspectionView";
 import { InterlocksManagerView } from "./components/interlocks/InterlocksManagerView";
 import { ReportsView } from "./components/reports/ReportsView";
+import { OfflineIndicator } from "./components/pwa/OfflineIndicator";
 
 export function App() {
   // Application Data States initialized from StorageService
@@ -244,6 +245,9 @@ export function App() {
           <span>Em conformidade com as normas NBR 5410, NBR 17094, NBR 5383, NR-10 e NR-12</span>
         </div>
       </footer>
+
+      {/* PWA Offline Network Indicator */}
+      <OfflineIndicator />
     </div>
   );
 }

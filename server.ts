@@ -36,6 +36,13 @@ app.get("/api/health", (_req, res) => {
   });
 });
 
+// Explicit manifest route for Android WebAPK & Bubblewrap
+app.get(["/manifest.webmanifest", "/manifest.json"], (_req, res) => {
+  res.sendFile(path.join(process.cwd(), "public", "manifest.webmanifest"), {
+    headers: { "Content-Type": "application/manifest+json" },
+  });
+});
+
 // Helper to call Gemini with model fallback
 async function generateWithGeminiFallback(
   ai: GoogleGenAI,
